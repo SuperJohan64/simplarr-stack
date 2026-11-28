@@ -30,8 +30,8 @@ OR
 ### Optional Tools
 
 * **[Maintainerr](https://github.com/maintainerr/maintainerr)**: Deletes unwanted media from your libraries based on; age, content type, tags, or other metadata.
-* **[Watchtower (forked by nicholas-fedor)](https://github.com/nicholas-fedor/watchtower)**: Automatically updates containers and deletes old images monthly on the 15th day at 4am.
-* **[Heimdall](https://docs.linuxserver.io/images/docker-heimdall/)**: A custom homepage that allows you to create bookmarks for all your apps.
+* **[Watchtower (forked by nicholas-fedor)](https://github.com/nicholas-fedor/watchtower)**: Automatically updates containers. Configured to update containers and delete old images monthly on the 15th day at 4am.
+* **[Heimdall](https://docs.linuxserver.io/images/docker-heimdall/)**: A custom homepage for all your bookmarks.
 
 ## Folder Structure
 
