@@ -34,7 +34,6 @@ services:
       - WIREGUARD_PRIVATE_KEY=${WIREGUARD_PRIVATE_KEY}
       - SERVER_COUNTRIES=${VPN_COUNTRY}
       - SERVER_REGIONS=${VPN_REGIONS}
-      - HEALTH_VPN_DURATION_INITIAL=120s
     volumes:
       - ${GLOBAL_DOCKERROOTPATH}/gluetun:/gluetun
     devices:
